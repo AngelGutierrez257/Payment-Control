@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Azure" />
+    <BuildType Name="Development" />
+    <Platform Name="Default" />
+  </Configurations>
+  <Folder Name="/Solution Items/" />
+  <Project Path="../../../../../../../../source/repos/Gestao de caixa/Gestao de caixa/Gestao de caixa.dtproj" Type="c9674dcb-5085-4a16-b785-4c70dd1589bd">
+    <Platform Project="?" />
+  </Project>
+  <Project Path="../../../../../../../../source/repos/Gestao de caixa/Testes/Testes.dtproj" Type="c9674dcb-5085-4a16-b785-4c70dd1589bd">
+    <BuildType Project="Development" />
+    <Platform Project="?" />
+  </Project>
+  <Project Path="../../../../../../source/repos/Gestao de caixa/Testes/Import XML/Import XML/Import XML.dtproj" Type="c9674dcb-5085-4a16-b785-4c70dd1589bd">
+    <BuildType Project="Development" />
+    <Platform Project="?" />
+  </Project>
+</Solution>
