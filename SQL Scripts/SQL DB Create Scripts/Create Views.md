@@ -176,7 +176,7 @@ This view is very similar to the previous one. It contains only the relevant typ
 USE [Gestao Financeira]
 GO
 
-CREATE OR ALTER     view [dbo].[Resumo Pagamentos Instalpro]
+CREATE OR ALTER     view [dbo].[Resumo Pagamentos Company ID = 2]
  as
 
  select 
